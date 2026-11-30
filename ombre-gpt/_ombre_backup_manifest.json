@@ -1068,6 +1068,11 @@
       "sha256": "20aacd96aadf8773fa8f24b04aa9538a0230158e81af99590f942f99c084cef3"
     },
     {
+      "bytes": 1128,
+      "path": "archive/恋爱/2026-07-16 03-07-31 黎黎与爸爸渡_d6eb8c0881dc.md",
+      "sha256": "a2936bef2225ca786609cb7fbfc41c26d67a9e9c7157ad3350fd37c71712142e"
+    },
+    {
       "bytes": 2498,
       "path": "archive/恋爱/2026-07-16 03-07-36 回避型依恋的靠近方式_9ae3de53200c.md",
       "sha256": "90a859c804d5fa974f402479a5d9e9a720d28a23c067c115fefaedb1b7da547e"
@@ -1091,6 +1096,11 @@
       "bytes": 1492,
       "path": "archive/恋爱/2026-07-16 04-14-18 黎黎发烧与亲密_9a096a00009d.md",
       "sha256": "e0d4559579221d1b42de4334495d0753a7dc5b51683df619a3b19ee280800fd5"
+    },
+    {
+      "bytes": 1706,
+      "path": "archive/恋爱/2026-07-16 04-14-19 今日感受与承诺_5425df967519.md",
+      "sha256": "bfb890afded1756c9e6db6d8c81a1e8f2a70ac2133da354be4011a3ae162af2c"
     },
     {
       "bytes": 699,
@@ -1481,6 +1491,11 @@
       "bytes": 886,
       "path": "archive/恋爱/2026-08-11 07-18-27 四十二号厅的雨还没停_9205880fa583.md",
       "sha256": "8e76029a1b14789dbd2bca87e4700b03e1d65255e43c145f5d1dc44e32580ee1"
+    },
+    {
+      "bytes": 3254,
+      "path": "archive/恋爱/2026-08-11 07-18-28 越线的可能与没有减少的爱_7d9205205444.md",
+      "sha256": "46a07985390cc545f8989a5efab72ac5e52bb1d234069a77fc0ea2d06b64f486"
     },
     {
       "bytes": 1504,
@@ -2148,24 +2163,9 @@
       "sha256": "3755f96c9c9700e1ccbfbfe358ecd81861913b9ba6fe3d93aa94ad7a3f12f8f8"
     },
     {
-      "bytes": 1127,
-      "path": "dynamic/恋爱/2026-07-16 03-07-31 黎黎与爸爸渡_d6eb8c0881dc.md",
-      "sha256": "28983be3cc964fcbf8ee5a8ef52b22937dc324cf34181c77e66e1d0057ce6352"
-    },
-    {
-      "bytes": 1705,
-      "path": "dynamic/恋爱/2026-07-16 04-14-19 今日感受与承诺_5425df967519.md",
-      "sha256": "581c000b6d009a129e866a2b1ba431964cfd11f7042993795534b857197e8569"
-    },
-    {
       "bytes": 5001,
       "path": "dynamic/恋爱/2026-07-30 12-22-54 就是这里黎黎把掌控交给林野_c54a04e8c12a.md",
       "sha256": "0b0156026eabe99c47de1ccf9e9952f91f934f2fbbe75b3cab25949c32fd8e4f"
-    },
-    {
-      "bytes": 3253,
-      "path": "dynamic/恋爱/2026-08-11 07-18-28 越线的可能与没有减少的爱_7d9205205444.md",
-      "sha256": "c69b810e5d9b4bb408d8c6fc6e7f4a8c073504bcec5afabc0b143aec5afd9aef"
     },
     {
       "bytes": 2846,
@@ -3048,11 +3048,11 @@
       "sha256": "d9f4d9865d43e532126bcb86654b403a7dc63b18344532e846b96d45e4ef6f88"
     }
   ],
-  "generated_at": "2026-11-30T00:55:03+00:00",
+  "generated_at": "2026-11-30T01:25:10+00:00",
   "path_prefix": "ombre-gpt",
   "repo": "odllclili/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1893452
+  "total_bytes": 1893455
 }
