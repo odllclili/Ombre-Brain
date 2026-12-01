@@ -303,6 +303,11 @@
       "sha256": "b109bddcdfc7dbd37d86a0d7d7a868dbf72016bcfedc369ee94d306231bc3e06"
     },
     {
+      "bytes": 1248,
+      "path": "archive/AI/2026-07-16 04-14-19 黎黎的探索与Ombre Brain_bf0529e24cb4.md",
+      "sha256": "750cc3e3f7d9b986d273f67684ad6caeca23aaa493a6aa328a758660ccda4ab8"
+    },
+    {
       "bytes": 908,
       "path": "archive/AI/2026-07-16 04-14-57 Ombre Brain记忆规则_add66fd3c060.md",
       "sha256": "b4b63f1d5b38ada92b4251465fc02d07c99d685a368823e3fd5b89e1a51f81d8"
@@ -316,6 +321,11 @@
       "bytes": 2116,
       "path": "archive/AI/2026-08-30 09-17-18 OB 指 Ombre Brain 记忆库_05ad3515be18.md",
       "sha256": "66236963d5ceb0723b62a95870f57b769c7a67140f28418569c3523e33b78ade"
+    },
+    {
+      "bytes": 2270,
+      "path": "archive/feel/2026-09-07 14-36-12 2026-09-07她羡慕的两种安定_ae6109b9494b.md",
+      "sha256": "24b8f4dbb0cef41da1b6a9d9cf71712ee4894d1c20ce3fd757b6a4006e1afb24"
     },
     {
       "bytes": 2155,
@@ -2068,16 +2078,6 @@
       "sha256": "37a939640a753153e4e563bac579696f5dece39bc7252adcdd82669e6698b499"
     },
     {
-      "bytes": 1247,
-      "path": "dynamic/AI/2026-07-16 04-14-19 黎黎的探索与Ombre Brain_bf0529e24cb4.md",
-      "sha256": "d068ad4261fa6d68269543776240abf80b14b776220009ec23d7e31c78cec1ca"
-    },
-    {
-      "bytes": 2269,
-      "path": "dynamic/feel/2026-09-07 14-36-12 2026-09-07她羡慕的两种安定_ae6109b9494b.md",
-      "sha256": "d2ab16f1d07efd6acf9a083ad92ff621e4ca6e508ee8c014ab22ac3285af169d"
-    },
-    {
       "bytes": 621,
       "path": "dynamic/self/2026-08-02 11-55-29_a77fa63a88f4.md",
       "sha256": "3466a5197dd51f6714af07e4bf5bd3f9dd010e79caa124268e754647583474a4"
@@ -3048,11 +3048,11 @@
       "sha256": "d9f4d9865d43e532126bcb86654b403a7dc63b18344532e846b96d45e4ef6f88"
     }
   ],
-  "generated_at": "2026-12-01T01:00:33+00:00",
+  "generated_at": "2026-12-01T01:30:42+00:00",
   "path_prefix": "ombre-gpt",
   "repo": "odllclili/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1893455
+  "total_bytes": 1893457
 }
