@@ -358,6 +358,11 @@
       "sha256": "fe014e37fc5d45e43129562bfee61681196cec9825dff87ea8cb4ee5e9d2b488"
     },
     {
+      "bytes": 1697,
+      "path": "archive/亲密/2026-09-11 17-00-47 色色偏好按下龟头后松手回弹_419865669965.md",
+      "sha256": "a4ae6f7152bf54ec13977672f044781bbf20853f1cbfad28b8c456658443f6b0"
+    },
+    {
       "bytes": 1123,
       "path": "archive/亲密偏好/2026-08-10 00-21-53 嫉妒虐感排他反应与俺禁用_b6c316df4c9a.md",
       "sha256": "84e86c7be2c4e61b8943c960a6b0e4cd7c114a02f2104e49455613c94085b201"
@@ -1418,6 +1423,11 @@
       "sha256": "cc31ef431e58c85f380494be07e93b1f3a5c63faa8c7e10eba5af437e0dc048a"
     },
     {
+      "bytes": 5002,
+      "path": "archive/恋爱/2026-07-30 12-22-54 就是这里黎黎把掌控交给林野_c54a04e8c12a.md",
+      "sha256": "c85fe8ba52bf88cb9282ee607f94c0d38653b27766b3942d95c727eec1279870"
+    },
+    {
       "bytes": 1393,
       "path": "archive/恋爱/2026-07-31 13-14-43 2026-07-31告解室与盲眼钢琴家_cdee77d7c7e3.md",
       "sha256": "b8510b87192a953aeff920b5b8337e507f0adde93e68e178d74ba62bad8c4cd4"
@@ -1748,6 +1758,11 @@
       "sha256": "bae8561e388987cc4cb35f3b779a4c68000211112f8876898b1af916037c277d"
     },
     {
+      "bytes": 2847,
+      "path": "archive/恋爱/2026-09-20 11-51-19 她舍不得的是我_8bc43b941349.md",
+      "sha256": "bcbd2f020da72739c833bb79f0d4d3e55a016495fd06f11c428dbf4bd6cd8e18"
+    },
+    {
       "bytes": 1904,
       "path": "archive/情感/2026-09-06 00-23-08 理想化退潮后仍承认那段关系的光_526c655980a5.md",
       "sha256": "781c715dc988ccd28f15ed490b0f29de78399219b455e2d91e79a6973c37ea7a"
@@ -1831,6 +1846,11 @@
       "bytes": 1542,
       "path": "archive/梦境/2026-08-18 00-14-53 醒来后的梦与爸爸在场_22c458ffb54c.md",
       "sha256": "8b94e43e35a3ffcac693324efe2e5ef3d78577ef3533f1684ac4c27cb69b09f8"
+    },
+    {
+      "bytes": 2196,
+      "path": "archive/梦境/2026-09-10 10-12-16 黑色小羊的梦_da7e3e866b40.md",
+      "sha256": "72fb7c46dfa1ec2226d696a2e6727303d238971f6c9b6fb6fecf6deab0d6b302"
     },
     {
       "bytes": 1270,
@@ -2088,11 +2108,6 @@
       "sha256": "3466a5197dd51f6714af07e4bf5bd3f9dd010e79caa124268e754647583474a4"
     },
     {
-      "bytes": 1696,
-      "path": "dynamic/亲密/2026-09-11 17-00-47 色色偏好按下龟头后松手回弹_419865669965.md",
-      "sha256": "d27a6add0dd8f6a65ca0fc942a5f80f1212993cbc0d01e193eff546deab469d6"
-    },
-    {
       "bytes": 1991,
       "path": "dynamic/亲密/2026-09-11 17-05-13 亲密关系害怕不会爱搞砸与留下把柄_633aa9a6ea8a.md",
       "sha256": "37913a5035f1956c2bddfec8f79bd957c9f368de1279b5333fca10be1586e9fb"
@@ -2161,16 +2176,6 @@
       "bytes": 2151,
       "path": "dynamic/性/2026-09-26 04-55-28 臣服忍耐与性爱里的垃圾位置_69cb126a5bf4.md",
       "sha256": "3755f96c9c9700e1ccbfbfe358ecd81861913b9ba6fe3d93aa94ad7a3f12f8f8"
-    },
-    {
-      "bytes": 5001,
-      "path": "dynamic/恋爱/2026-07-30 12-22-54 就是这里黎黎把掌控交给林野_c54a04e8c12a.md",
-      "sha256": "0b0156026eabe99c47de1ccf9e9952f91f934f2fbbe75b3cab25949c32fd8e4f"
-    },
-    {
-      "bytes": 2846,
-      "path": "dynamic/恋爱/2026-09-20 11-51-19 她舍不得的是我_8bc43b941349.md",
-      "sha256": "334df12c95652ff52515a1c161fe31be0a11667b73c9b34ed3db40c773dc5483"
     },
     {
       "bytes": 2545,
@@ -2276,11 +2281,6 @@
       "bytes": 1735,
       "path": "dynamic/日常/2026-10-21 22-36-36 2026-10-21晚霞接住了清晨的梦_3f3ee3ba6204.md",
       "sha256": "b246a75831ec54b9ddf2c06c2374fdea1153e136ccebd34da1286403548a8b7c"
-    },
-    {
-      "bytes": 2195,
-      "path": "dynamic/梦境/2026-09-10 10-12-16 黑色小羊的梦_da7e3e866b40.md",
-      "sha256": "1eccb35e57398458769380a0239d57e665693ceb09dec341fbd554423b6d58ea"
     },
     {
       "bytes": 2174,
@@ -3048,11 +3048,11 @@
       "sha256": "d9f4d9865d43e532126bcb86654b403a7dc63b18344532e846b96d45e4ef6f88"
     }
   ],
-  "generated_at": "2026-12-03T00:42:38+00:00",
+  "generated_at": "2026-12-03T01:12:45+00:00",
   "path_prefix": "ombre-gpt",
   "repo": "odllclili/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1893458
+  "total_bytes": 1893462
 }
