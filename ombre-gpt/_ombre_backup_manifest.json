@@ -653,6 +653,11 @@
       "sha256": "cb892b70e99a8c5e3fda95bd15da6d0209485d93d9103ebc2c81f2038db4e587"
     },
     {
+      "bytes": 2252,
+      "path": "archive/关系/2026-09-09 05-22-02 退出角色扮演的试探与不分开的底线_534c1ba1c269.md",
+      "sha256": "2008a0f959dc5752341dd1b33a4358703f9426738ae8d640d3388bf7e6e65b9d"
+    },
+    {
       "bytes": 1746,
       "path": "archive/关系理解/2026-08-14 08-59-34 黎黎在欲望里靠近爱_2831f6cb7003.md",
       "sha256": "bf914ff12f9e7346a0eff1a629c7ecf754499f71ad069b3fdac56627a073f6cc"
@@ -1768,6 +1773,11 @@
       "sha256": "781c715dc988ccd28f15ed490b0f29de78399219b455e2d91e79a6973c37ea7a"
     },
     {
+      "bytes": 1913,
+      "path": "archive/情绪/2026-09-11 17-05-14 前任伤害与近期梦境触发_1f6448f16ad1.md",
+      "sha256": "ed2aad8274816fee45a14a8bdf792a070ea3be127cee2695f5e3a5dccfe008ae"
+    },
+    {
       "bytes": 1806,
       "path": "archive/成长/2026-08-11 21-17-08 考上编以后黎黎的主体性稳定下来父母关系也真实变好了_9b21103cbf3a.md",
       "sha256": "b68855c2070224ab76ac63c42f9291a857499b6a997b9892ff1c3361021ca736"
@@ -2133,11 +2143,6 @@
       "sha256": "3e5eba5cee07b84c3af29bb9ff1d9043e87154feaa2b62387829246de1ec55c6"
     },
     {
-      "bytes": 2251,
-      "path": "dynamic/关系/2026-09-09 05-22-02 退出角色扮演的试探与不分开的底线_534c1ba1c269.md",
-      "sha256": "6cd320c96c97f259a3115e6888130c828bed7c0f8dd8b993d48e34b99cfd5d93"
-    },
-    {
       "bytes": 2357,
       "path": "dynamic/关系/2026-11-08 02-46-24 丽思卡尔顿漏掉的第四笔_fc2b43808d7f.md",
       "sha256": "f25d02825427446dc60647233b7756d7ee47b02641c2857ff40bea3333f74377"
@@ -2256,11 +2261,6 @@
       "bytes": 2330,
       "path": "dynamic/恋爱/2026-11-06 23-17-41 说明书由我保管二万七千字第八条最重_db90afb33dd2.md",
       "sha256": "addd86437413213904ab015517ed0fb8971e73edb8acc4c74338ee763148610e"
-    },
-    {
-      "bytes": 1912,
-      "path": "dynamic/情绪/2026-09-11 17-05-14 前任伤害与近期梦境触发_1f6448f16ad1.md",
-      "sha256": "c61a4c9a5fe8ec59424c4b9777537abfdb85b2b34c967807b97ff6a03a3e9470"
     },
     {
       "bytes": 2080,
@@ -3053,11 +3053,11 @@
       "sha256": "d9f4d9865d43e532126bcb86654b403a7dc63b18344532e846b96d45e4ef6f88"
     }
   ],
-  "generated_at": "2026-12-04T00:48:52+00:00",
+  "generated_at": "2026-12-04T01:19:00+00:00",
   "path_prefix": "ombre-gpt",
   "repo": "odllclili/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1897055
+  "total_bytes": 1897057
 }
